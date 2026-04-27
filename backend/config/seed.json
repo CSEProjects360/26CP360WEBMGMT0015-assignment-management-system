@@ -1,0 +1,501 @@
+{
+  "admin": {
+    "email": "admin@example.com",
+    "password": "Admin@123",
+    "displayName": "System Admin",
+    "role": "admin"
+  },
+  "categories": [
+    "Assignment Learners",
+    "Assignment Instructors",
+    "Assignment Course Batches",
+    "Assignment Assessments",
+    "Assignment Fee Ledgers"
+  ],
+  "departments": [
+    "Academic Admin",
+    "Teacher",
+    "Student Coordinator",
+    "Account Clerk"
+  ],
+  "records": [
+    {
+      "title": "Assignment Semester Enrollment File",
+      "description": "Learner Code: AL-2026-0001 | Name: Aarav Sharma | Category: Assignment Operations | Owner Name: Aarav Sharma",
+      "status": "Active"
+    },
+    {
+      "title": "Assignment Scholarship Review List",
+      "description": "Learner Code: AL-2026-0002 | Name: Diya Patel | Category: Assignment Service | Owner Name: Diya Patel",
+      "status": "Pending Review"
+    },
+    {
+      "title": "Assignment Certificate Issue Queue",
+      "description": "Learner Code: AL-2026-0003 | Name: Rohan Mehta | Category: Assignment Review | Owner Name: Rohan Mehta",
+      "status": "Approved"
+    },
+    {
+      "title": "Assignment Class 10 Science Batch",
+      "description": "Learner Code: AL-2026-0004 | Name: Ananya Rao | Category: Assignment Support | Owner Name: Ananya Rao",
+      "status": "In Progress"
+    },
+    {
+      "title": "Assignment Semester Enrollment File",
+      "description": "Learner Code: AL-2026-0005 | Name: Kabir Singh | Category: Assignment Operations | Owner Name: Kabir Singh",
+      "status": "Closed"
+    },
+    {
+      "title": "Assignment Scholarship Review List",
+      "description": "Learner Code: AL-2026-0006 | Name: Isha Nair | Category: Assignment Service | Owner Name: Isha Nair",
+      "status": "Escalated"
+    },
+    {
+      "title": "Assignment Certificate Issue Queue",
+      "description": "Learner Code: AL-2026-0007 | Name: Arjun Verma | Category: Assignment Review | Owner Name: Arjun Verma",
+      "status": "Active"
+    },
+    {
+      "title": "Assignment Class 10 Science Batch",
+      "description": "Learner Code: AL-2026-0008 | Name: Meera Iyer | Category: Assignment Support | Owner Name: Meera Iyer",
+      "status": "Pending Review"
+    },
+    {
+      "title": "Assignment Semester Enrollment File",
+      "description": "Learner Code: AL-2026-0009 | Name: Vivaan Joshi | Category: Assignment Operations | Owner Name: Vivaan Joshi",
+      "status": "Approved"
+    },
+    {
+      "title": "Assignment Scholarship Review List",
+      "description": "Learner Code: AL-2026-0010 | Name: Sara Khan | Category: Assignment Service | Owner Name: Sara Khan",
+      "status": "In Progress"
+    }
+  ],
+  "transactions": [
+    {
+      "type": "Enroll Learner",
+      "amount": 100,
+      "note": "Enroll Learner for assignment management with clear steps, ownership, and audit-ready status updates."
+    },
+    {
+      "type": "Record Attendance",
+      "amount": 200,
+      "note": "Record Attendance for assignment management with clear steps, ownership, and audit-ready status updates."
+    },
+    {
+      "type": "Publish Academic Report",
+      "amount": 300,
+      "note": "Publish Academic Report for assignment management with clear steps, ownership, and audit-ready status updates."
+    }
+  ],
+  "domainEntities": [
+    {
+      "name": "AssignmentLearner",
+      "plural": "Assignment Learners",
+      "route": "/assignment-learners",
+      "seed": [
+        {
+          "learnerCode": "AL-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Assignment Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "rollNo": "AL-2026-0001",
+          "className": "Class 8-A",
+          "guardianName": "Aarav Sharma",
+          "title": "Assignment Semester Enrollment File"
+        },
+        {
+          "learnerCode": "AL-2026-0002",
+          "name": "Diya Patel",
+          "category": "Assignment Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "rollNo": "AL-2026-0002",
+          "className": "Class 9-B",
+          "guardianName": "Diya Patel",
+          "title": "Assignment Scholarship Review List"
+        },
+        {
+          "learnerCode": "AL-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Assignment Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "rollNo": "AL-2026-0003",
+          "className": "Batch 2026",
+          "guardianName": "Rohan Mehta",
+          "title": "Assignment Certificate Issue Queue"
+        },
+        {
+          "learnerCode": "AL-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Assignment Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "rollNo": "AL-2026-0004",
+          "className": "Grade 10-C",
+          "guardianName": "Ananya Rao",
+          "title": "Assignment Class 10 Science Batch"
+        },
+        {
+          "learnerCode": "AL-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Assignment Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "rollNo": "AL-2026-0005",
+          "className": "Class 8-A",
+          "guardianName": "Kabir Singh",
+          "title": "Assignment Semester Enrollment File"
+        },
+        {
+          "learnerCode": "AL-2026-0006",
+          "name": "Isha Nair",
+          "category": "Assignment Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "rollNo": "AL-2026-0006",
+          "className": "Class 9-B",
+          "guardianName": "Isha Nair",
+          "title": "Assignment Scholarship Review List"
+        },
+        {
+          "learnerCode": "AL-2026-0007",
+          "name": "Arjun Verma",
+          "category": "Assignment Review",
+          "ownerName": "Arjun Verma",
+          "status": "Active",
+          "rollNo": "AL-2026-0007",
+          "className": "Batch 2026",
+          "guardianName": "Arjun Verma",
+          "title": "Assignment Certificate Issue Queue"
+        },
+        {
+          "learnerCode": "AL-2026-0008",
+          "name": "Meera Iyer",
+          "category": "Assignment Support",
+          "ownerName": "Meera Iyer",
+          "status": "Pending Review",
+          "rollNo": "AL-2026-0008",
+          "className": "Grade 10-C",
+          "guardianName": "Meera Iyer",
+          "title": "Assignment Class 10 Science Batch"
+        },
+        {
+          "learnerCode": "AL-2026-0009",
+          "name": "Vivaan Joshi",
+          "category": "Assignment Operations",
+          "ownerName": "Vivaan Joshi",
+          "status": "Approved",
+          "rollNo": "AL-2026-0009",
+          "className": "Class 8-A",
+          "guardianName": "Vivaan Joshi",
+          "title": "Assignment Semester Enrollment File"
+        },
+        {
+          "learnerCode": "AL-2026-0010",
+          "name": "Sara Khan",
+          "category": "Assignment Service",
+          "ownerName": "Sara Khan",
+          "status": "In Progress",
+          "rollNo": "AL-2026-0010",
+          "className": "Class 9-B",
+          "guardianName": "Sara Khan",
+          "title": "Assignment Scholarship Review List"
+        }
+      ]
+    },
+    {
+      "name": "AssignmentInstructor",
+      "plural": "Assignment Instructors",
+      "route": "/assignment-instructors",
+      "seed": [
+        {
+          "instructorCode": "AI-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Assignment Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "employeeNo": "AI-2026-0001",
+          "subject": "Northstar Operations Assignment Instructor",
+          "department": "Assignment Operations",
+          "title": "Assignment Semester Enrollment File"
+        },
+        {
+          "instructorCode": "AI-2026-0002",
+          "name": "Diya Patel",
+          "category": "Assignment Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "employeeNo": "AI-2026-0002",
+          "subject": "Greenfield Services Assignment Instructor",
+          "department": "Assignment Service",
+          "title": "Assignment Scholarship Review List"
+        },
+        {
+          "instructorCode": "AI-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Assignment Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "employeeNo": "AI-2026-0003",
+          "subject": "BluePeak Solutions Assignment Instructor",
+          "department": "Assignment Review",
+          "title": "Assignment Certificate Issue Queue"
+        },
+        {
+          "instructorCode": "AI-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Assignment Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "employeeNo": "AI-2026-0004",
+          "subject": "MetroCare Group Assignment Instructor",
+          "department": "Assignment Support",
+          "title": "Assignment Class 10 Science Batch"
+        },
+        {
+          "instructorCode": "AI-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Assignment Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "employeeNo": "AI-2026-0005",
+          "subject": "Sunrise Associates Assignment Instructor",
+          "department": "Assignment Operations",
+          "title": "Assignment Semester Enrollment File"
+        },
+        {
+          "instructorCode": "AI-2026-0006",
+          "name": "Isha Nair",
+          "category": "Assignment Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "employeeNo": "AI-2026-0006",
+          "subject": "Vertex Admin Office Assignment Instructor",
+          "department": "Assignment Service",
+          "title": "Assignment Scholarship Review List"
+        }
+      ]
+    },
+    {
+      "name": "AssignmentCourseBatch",
+      "plural": "Assignment Course Batches",
+      "route": "/assignment-course-batches",
+      "seed": [
+        {
+          "courseBatchCode": "ACB-2026-0001",
+          "name": "Class 8-A",
+          "category": "Assignment Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "batchCode": "ACB-2026-0001",
+          "courseName": "Aarav Sharma",
+          "schedule": "Northstar Operations Assignment Course Batche 1",
+          "title": "Assignment Semester Enrollment File"
+        },
+        {
+          "courseBatchCode": "ACB-2026-0002",
+          "name": "Class 9-B",
+          "category": "Assignment Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "batchCode": "ACB-2026-0002",
+          "courseName": "Diya Patel",
+          "schedule": "Greenfield Services Assignment Course Batche 2",
+          "title": "Assignment Scholarship Review List"
+        },
+        {
+          "courseBatchCode": "ACB-2026-0003",
+          "name": "Batch 2026",
+          "category": "Assignment Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "batchCode": "ACB-2026-0003",
+          "courseName": "Rohan Mehta",
+          "schedule": "BluePeak Solutions Assignment Course Batche 3",
+          "title": "Assignment Certificate Issue Queue"
+        },
+        {
+          "courseBatchCode": "ACB-2026-0004",
+          "name": "Grade 10-C",
+          "category": "Assignment Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "batchCode": "ACB-2026-0004",
+          "courseName": "Ananya Rao",
+          "schedule": "MetroCare Group Assignment Course Batche 4",
+          "title": "Assignment Class 10 Science Batch"
+        },
+        {
+          "courseBatchCode": "ACB-2026-0005",
+          "name": "Class 8-A",
+          "category": "Assignment Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "batchCode": "ACB-2026-0005",
+          "courseName": "Kabir Singh",
+          "schedule": "Sunrise Associates Assignment Course Batche 5",
+          "title": "Assignment Semester Enrollment File"
+        },
+        {
+          "courseBatchCode": "ACB-2026-0006",
+          "name": "Class 9-B",
+          "category": "Assignment Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "batchCode": "ACB-2026-0006",
+          "courseName": "Isha Nair",
+          "schedule": "Vertex Admin Office Assignment Course Batche 6",
+          "title": "Assignment Scholarship Review List"
+        }
+      ]
+    },
+    {
+      "name": "AssignmentAssessment",
+      "plural": "Assignment Assessments",
+      "route": "/assignment-assessments",
+      "seed": [
+        {
+          "assessmentCode": "AA-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Assignment Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "assessmentNo": "AA-2026-0001",
+          "assessmentType": "Assignment Operations",
+          "marks": "Northstar Operations Assignment Assessment 1",
+          "title": "Assignment Semester Enrollment File"
+        },
+        {
+          "assessmentCode": "AA-2026-0002",
+          "name": "Diya Patel",
+          "category": "Assignment Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "assessmentNo": "AA-2026-0002",
+          "assessmentType": "Assignment Service",
+          "marks": "Greenfield Services Assignment Assessment 2",
+          "title": "Assignment Scholarship Review List"
+        },
+        {
+          "assessmentCode": "AA-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Assignment Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "assessmentNo": "AA-2026-0003",
+          "assessmentType": "Assignment Review",
+          "marks": "BluePeak Solutions Assignment Assessment 3",
+          "title": "Assignment Certificate Issue Queue"
+        },
+        {
+          "assessmentCode": "AA-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Assignment Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "assessmentNo": "AA-2026-0004",
+          "assessmentType": "Assignment Support",
+          "marks": "MetroCare Group Assignment Assessment 4",
+          "title": "Assignment Class 10 Science Batch"
+        },
+        {
+          "assessmentCode": "AA-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Assignment Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "assessmentNo": "AA-2026-0005",
+          "assessmentType": "Assignment Operations",
+          "marks": "Sunrise Associates Assignment Assessment 5",
+          "title": "Assignment Semester Enrollment File"
+        },
+        {
+          "assessmentCode": "AA-2026-0006",
+          "name": "Isha Nair",
+          "category": "Assignment Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "assessmentNo": "AA-2026-0006",
+          "assessmentType": "Assignment Service",
+          "marks": "Vertex Admin Office Assignment Assessment 6",
+          "title": "Assignment Scholarship Review List"
+        }
+      ]
+    },
+    {
+      "name": "AssignmentFeeLedger",
+      "plural": "Assignment Fee Ledgers",
+      "route": "/assignment-fee-ledgers",
+      "seed": [
+        {
+          "feeLedgerCode": "AFL-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Assignment Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "receiptNo": "AFL-2026-0001",
+          "amount": 1250,
+          "paymentStatus": "Active",
+          "title": "Assignment Semester Enrollment File"
+        },
+        {
+          "feeLedgerCode": "AFL-2026-0002",
+          "name": "Diya Patel",
+          "category": "Assignment Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "receiptNo": "AFL-2026-0002",
+          "amount": 2500,
+          "paymentStatus": "Pending Review",
+          "title": "Assignment Scholarship Review List"
+        },
+        {
+          "feeLedgerCode": "AFL-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Assignment Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "receiptNo": "AFL-2026-0003",
+          "amount": 3750,
+          "paymentStatus": "Approved",
+          "title": "Assignment Certificate Issue Queue"
+        },
+        {
+          "feeLedgerCode": "AFL-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Assignment Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "receiptNo": "AFL-2026-0004",
+          "amount": 5000,
+          "paymentStatus": "In Progress",
+          "title": "Assignment Class 10 Science Batch"
+        },
+        {
+          "feeLedgerCode": "AFL-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Assignment Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "receiptNo": "AFL-2026-0005",
+          "amount": 6250,
+          "paymentStatus": "Closed",
+          "title": "Assignment Semester Enrollment File"
+        },
+        {
+          "feeLedgerCode": "AFL-2026-0006",
+          "name": "Isha Nair",
+          "category": "Assignment Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "receiptNo": "AFL-2026-0006",
+          "amount": 7500,
+          "paymentStatus": "Escalated",
+          "title": "Assignment Scholarship Review List"
+        }
+      ]
+    }
+  ]
+}
